@@ -1,8 +1,6 @@
 import os
 from app import create_app
 
-import utils.transport
-import utils.session
 print("Current working directory:", os.getcwd())  # Print current working directory
 
 # Create an instance of the Flask application
